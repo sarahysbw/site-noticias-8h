@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notícias da Educação - Turma 8H</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+            background: white;
+            min-height: 400px;
+        }
+        .noticia {
+            border-bottom: 1px solid #ccc;
+            padding: 15px 0;
+        }
+        .noticia:last-child {
+            border-bottom: none;
+        }
+        .espaco-vazio {
+            text-align: center;
+            color: #777;
+            font-style: italic;
+            padding: 50px 0;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Notícias da Educação</h1>
+        <p>Turma 8H - Escola Sidronia Nunes Pires</p>
+    </header>
+
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Notícias</a>
+        <a href="#">Eventos</a>
+        <a href="#">Contato</a>
+    </nav>
+
+    <main>
+        <h2>Últimas Notícias</h2>
+
+        <!-- Espaço para notícias -->
+        <div class="espaco-vazio">
+            Nenhuma notícia publicada ainda. Clique aqui para adicionar.
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 Turma 8H - Escola Sidronia Nunes Pires | Desenvolvido com ♥
+    </footer>
+
+</body>
+</html>
